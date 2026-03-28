@@ -1,0 +1,68 @@
+/* General Body Styling */
+body {
+    background-color: #eef2f7;        /* required */
+    font-family: 'Segoe UI', sans-serif; /* required */
+    margin: 0;                        /* required */
+    padding: 0;                       /* required */
+}
+
+/* Header Styling */
+header {
+    text-align: center;
+    padding: 40px 20px;               /* required */
+    background-color: #1e293b;
+    color: white;
+}
+
+/* Video Container */
+.video-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 40px;                    /* required */
+}
+
+/* Video Card */
+.video-card {
+    background-color: white;          /* required */
+    border-radius: 15px;              /* required */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* required */
+    overflow: hidden;
+    margin: 10px;                     /* required */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Image */
+.video-card img {
+    width: 100%;
+    display: block;
+}
+
+/* Video Info */
+.video-info {
+    padding: 20px;                    /* required */
+}
+
+/* Hover Effect */
+.video-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .video-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .video-container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    header {
+        padding: 20px;
+    }
+}
